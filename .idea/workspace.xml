@@ -4,8 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4edf5170-b855-4930-9a1b-21e662e16a35" name="Changes" comment="feat:&quot;First lambda function for image fetching&quot;">
-      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" />
+    <list default="true" id="4edf5170-b855-4930-9a1b-21e662e16a35" name="Changes" comment="fix:&quot;Minor fixes&quot;">
+      <change afterPath="$PROJECT_DIR$/MenuFetchLambda/fetchMenuImage/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/common/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/common/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/generateQR/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/generateQR/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/generateQR/app/core.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/lambda_function.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QRGenerateLambda/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/QRGenerateTest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/db.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fetchMenuImage/app/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fetchMenuImage/app/core.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lambda_function.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +41,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;citruswhale&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/citruswhale/QrunchLambdas&quot;,
+    &quot;accountId&quot;: &quot;0e445fc4-554c-4a7b-8c92-2095db11ec08&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -33,15 +64,25 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.core.executor": "Run",
     "Python.db.executor": "Run",
     "Python.lambda_function.executor": "Run",
+    "Python.test.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Srinidhi/Learning/computer/QrunchLambdas/QRGenerateLambda/common"
   }
 }]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Srinidhi\Learning\computer\QrunchLambdas\QRGenerateLambda\common" />
+      <recent name="C:\Srinidhi\Learning\computer\QrunchLambdas\QRGenerateLambda" />
+      <recent name="C:\Srinidhi\Learning\computer\QrunchLambdas\MenuFetchLambda\fetchMenuImage" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Srinidhi\Learning\computer\QrunchLambdas\Tests" />
+      <recent name="C:\Srinidhi\Learning\computer\QrunchLambdas\QRGenerateLambda\generateQR\app" />
       <recent name="C:\Srinidhi\Learning\computer\QrunchLambdas" />
     </key>
   </component>
@@ -69,7 +110,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756990535027</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="fix:&quot;Minor fixes&quot;">
+      <option name="closed" value="true" />
+      <created>1756990598267</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1756990598267</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -85,6 +134,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat:&quot;First lambda function for image fetching&quot;" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat:&quot;First lambda function for image fetching&quot;" />
+    <MESSAGE value="fix:&quot;Minor fixes&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix:&quot;Minor fixes&quot;" />
   </component>
 </project>
