@@ -5,7 +5,7 @@ import json
 class App:
     def run(self, event, context):
         try:
-            vendor_id = event.get("vendorId")
+            vendor_id = event["queryStringParameters"].get("vendorId")
             if not vendor_id:
                 return error_response("Missing vendorId", 400)
 
@@ -15,7 +15,8 @@ class App:
 
             return {
                 "statusCode": 200,
-                "body": {"imageUrl": image_url}
+                "headers": {"Content-Type": "application/json"},
+                "body": json.dumps({"imageUrl": image_url})
             }
 
         except Exception as e:
