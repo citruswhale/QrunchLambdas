@@ -8,7 +8,7 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 import qrcode
 from qrcode.image.pil import PilImage
 
-from QRGenerateLambda.common.utils import error_response, logger
+from common.utils import error_response, logger
 
 AES_KEY_B64 = os.environ["AES_KEY_BASE64"]
 AES_KEY = base64.urlsafe_b64decode(AES_KEY_B64)
